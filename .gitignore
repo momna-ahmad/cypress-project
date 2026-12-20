@@ -1,0 +1,20 @@
+# ---- Node / Cypress (Part B) ----
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+npm-debug.log*
+.env
+
+# ---- IDEs & Editors ----
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# ---- OS files ----
+Thumbs.db
+Desktop.ini
+.DS_Store
